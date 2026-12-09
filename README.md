@@ -49,14 +49,14 @@ The dataset is not included in this repository. Please download it from Kaggle a
 Add the confusion matrix and a screenshot of the app here, for example:
 
 ### Confusion matrix (MobileNetV2)
-![MobileNetV2 confusion matrix](images/MobileNet.png)
+![MobileNetV2 confusion matrix](Images/MobileNet.png)
 
 ### Confusion matrix (Baseline CNN)
-![Baseline confusion matrix](images/BaseLine.png)
+![Baseline confusion matrix](Images/BaseLine.png)
 
 ### App demo
-![App home](images/home.png)
-![App prediction](images/demo.png)
+![App home](Images/home.png)
+![App Demo](Images/demo.png)
 
 ## Project structure
 
