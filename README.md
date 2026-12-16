@@ -116,6 +116,4 @@ Python, TensorFlow / Keras, scikit-learn, NumPy, Pandas, Matplotlib, Seaborn, Pi
 - PlantVillage dataset (Hughes and Salathé; Penn State University)
 - MobileNetV2 (Sandler et al., 2018), pretrained on ImageNet
 
-## Author
 
-Zeyaam Nayyer
